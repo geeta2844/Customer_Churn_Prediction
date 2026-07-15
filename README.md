@@ -93,7 +93,6 @@ CUSTOMER_CHURN_PREDICTION/
 ├── feature_names.pkl
 ├── requirements.txt
 ├── README.md
-└── screenshots/
 ```
 
 ---
